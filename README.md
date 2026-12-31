@@ -1,5 +1,7 @@
 # 작은 불빛 공방 · CircuitFlow
 
+[🎬 데모 영상](https://www.youtube.com/watch?v=OAAo1_EIiCA&feature=youtu.be) · [🇯🇵 日本語 README](README-JP.md) · [📖 게임플레이 및 개발 문서](Docs/gameplay.md)
+
 [**웹에서 플레이**](https://small-light-workshop.pages.dev/)　·　[**Android APK**](https://github.com/mino0210/CircuitFlow/releases/download/v1.0.0/Small-Light-Workshop.apk)　·　[릴리스 및 체크섬](https://github.com/mino0210/CircuitFlow/releases/tag/v1.0.0)
 
 회로 타일을 시계 방향으로 돌려 모든 전구에 불을 켜는 퍼즐 게임입니다. 6×6 작업판에서 시작해 10×10까지 커지며, 챕터를 마칠 때마다 복원한 소품이 공방에 놓입니다.
@@ -9,6 +11,10 @@
 | ![공방 시작 화면](Screenshots/Main.png) | ![다섯 챕터](Screenshots/Chapters.png) | ![첫 회로와 회전할 타일](Screenshots/Play.png) | ![첫 회로 별 세 개](Screenshots/Result.png) |
 
 **Unity 6000.3.6f1 · C# · uGUI · Input System · Web / Android · 한국어**
+
+## 제작 배경
+
+게임잼처럼 제한된 시간 안에 한 편의 게임을 완성하는 경험을 해 보고 싶어, 하루 안에 필요한 에셋을 수집·제작하고 게임을 개발했습니다. 완성한 앱은 국내 앱 마켓 **원스토어(ONE store)**에 등록했습니다.
 
 ## 첫 회로 플레이
 
